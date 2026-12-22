@@ -1,0 +1,73 @@
+{
+  "summary": "POC review with the CTO. Latency dropped from 9s to 0.8s and cost per query was about 30% lower. The CTO set clear criteria, asked to start the security review now, and wants to decide before the end of December.",
+  "meddpicc": {
+    "metrics": {
+      "score": 3,
+      "evidence": "p95 latency 9s to 0.8s; cost per query ~30% lower; CTO wants it in the business case"
+    },
+    "economic_buyer": {
+      "score": 3,
+      "evidence": "CTO: 'I can fund it this quarter'"
+    },
+    "decision_criteria": {
+      "score": 3,
+      "evidence": "Under 2s, lower cost than today, pass security review"
+    },
+    "decision_process": {
+      "score": 2,
+      "evidence": "Business case, then commercial proposal, decision before end of December"
+    },
+    "paper_process": {
+      "score": 2,
+      "evidence": "InfoSec vendor assessment (~5 weeks), procurement, legal on the MSA"
+    },
+    "identify_pain": {
+      "score": 3,
+      "evidence": "Warehouse bill up 40%; tuning time; Q2 launch at risk"
+    },
+    "champion": {
+      "score": 2,
+      "evidence": "Priya is setting up the InfoSec introduction"
+    },
+    "competition": {
+      "score": 3,
+      "evidence": "Vertexa could not run a POC; 'It's you or staying as we are'"
+    }
+  },
+  "pains": [
+    "Warehouse bill up 40% this year",
+    "Engineering time lost to tuning",
+    "Q2 Southeast Asia launch depends on fast dashboards"
+  ],
+  "objections": [
+    {
+      "category": "price",
+      "quote": "My question is cost. Our warehouse bill is already up forty percent this year."
+    }
+  ],
+  "competitors": [
+    "Vertexa",
+    "status quo"
+  ],
+  "next_steps": [
+    {
+      "action": "Send security pack and business case draft",
+      "owner": "seller",
+      "due": "2026-11-07"
+    },
+    {
+      "action": "Introduce Lumen to InfoSec",
+      "owner": "buyer",
+      "due": "2026-11-05"
+    },
+    {
+      "action": "Send commercial proposal once the business case is agreed",
+      "owner": "seller",
+      "due": null
+    }
+  ],
+  "risks": [
+    "Security review takes about five weeks and could push past the Q2 launch"
+  ],
+  "buyer_sentiment": "positive"
+}

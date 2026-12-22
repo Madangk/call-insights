@@ -1,0 +1,35 @@
+CALL: kestrel-1
+DEAL: Kestrel Commerce
+DATE: 2026-12-02
+ATTENDEES: Sam (AE, Lumen Data Cloud), Meera Iyer (VP Engineering), Rohit Das (Staff Engineer), Kestrel Commerce
+NOTE: Fictional transcript for demonstration.
+
+Meera: We're rebuilding our recommendations pipeline. Right now features are computed in Kafka streams and stored in Postgres, and it's falling over during sales events.
+
+Sam: How bad is it during a sale?
+
+Rohit: Last Diwali sale, recommendations were stale for about four hours. Our analytics team estimated it cost us around two percent of GMV for those days.
+
+Sam: That's a real number. What does success look like?
+
+Meera: Fresh features within a minute, even at ten times normal traffic. And I need Rohit's team out of firefighting mode.
+
+Sam: Are you evaluating anything else?
+
+Meera: We've considered building it ourselves on ClickHouse. Rohit likes that idea.
+
+Rohit: I do, but we don't have the people to run it.
+
+Sam: Who signs off on something like this?
+
+Meera: I own the budget for platform tooling up to a limit. Above that, it goes to our CFO. We'd want security sign-off too, but it's usually quick for us.
+
+Sam: What timing are you working to?
+
+Meera: The next big sale is in April, so we'd want to be live by end of February.
+
+Sam: Could we run a two-week technical evaluation in January with Rohit's team?
+
+Meera: Yes. Rohit, can you own that? Sam, send us the evaluation plan by December 9.
+
+Sam: Will do.

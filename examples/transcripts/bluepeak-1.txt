@@ -1,0 +1,33 @@
+CALL: bluepeak-1
+DEAL: Bluepeak Lending
+DATE: 2026-10-14
+ATTENDEES: Sam (AE, Lumen Data Cloud), Karan Shah (Data Platform Lead, Bluepeak Lending)
+NOTE: Fictional transcript for demonstration.
+
+Sam: Karan, what made you take this call?
+
+Karan: Honestly, curiosity. Our risk models run overnight batches and the regulator now wants daily reporting earlier in the morning. Some jobs finish at 7am and the reports are due at 8.
+
+Sam: What happens if a job runs late?
+
+Karan: We've missed the window twice this year. Compliance escalated it both times.
+
+Sam: What are you using today?
+
+Karan: Spark jobs on our own cluster, plus an on-prem Oracle database. We also have a Databricks evaluation going on in another team.
+
+Sam: Who would decide on a change like this?
+
+Karan: Not me alone. Probably our CIO, but there's a platform committee too. I don't know exactly how it works.
+
+Sam: Any concerns so far?
+
+Karan: Data residency. Our data has to stay in India, and anything cloud goes through a long security review. Also budgets for next year aren't set yet.
+
+Sam: Fair. Would it be useful to see how other lenders handled the residency question?
+
+Karan: Maybe. Send something over and I'll take a look.
+
+Sam: I'll send a short case study. Shall we put another call in the diary?
+
+Karan: Let's see after I read it.

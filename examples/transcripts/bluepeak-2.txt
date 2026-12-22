@@ -1,0 +1,25 @@
+CALL: bluepeak-2
+DEAL: Bluepeak Lending
+DATE: 2026-11-18
+ATTENDEES: Sam (AE, Lumen Data Cloud), Karan Shah (Data Platform Lead), Bluepeak Lending
+NOTE: Fictional transcript for demonstration.
+
+Sam: Karan, did the case study help on data residency?
+
+Karan: It did, the India region answers that. But things have shifted. The Databricks team is presenting to the platform committee next month, and leadership wants one platform, not two.
+
+Sam: What would the committee need to see from us?
+
+Karan: Cost over three years and proof we can run the regulatory batch faster. But I can't get you in front of them. The CIO hasn't been involved yet.
+
+Sam: How do you feel about where this is heading?
+
+Karan: Honestly, I think Databricks has the inside track. Our budget is also frozen until April.
+
+Sam: If I put together a three-year cost comparison, would you share it with the committee?
+
+Karan: I could forward it, sure.
+
+Sam: I'll send it next week.
+
+Karan: Okay. No promises.

@@ -1,0 +1,69 @@
+{
+  "summary": "Discovery with the Head of Data Engineering. Merchant dashboards take 8 to 12 seconds at peak and must be under 2 seconds before the Q2 Southeast Asia launch. A two-week POC on Northwind's data was agreed.",
+  "meddpicc": {
+    "metrics": {
+      "score": 2,
+      "evidence": "Dashboards take 8-12s at peak; target under 2s before the Q2 launch"
+    },
+    "economic_buyer": {
+      "score": 1,
+      "evidence": "Anything above budget goes to Arjun, the CTO"
+    },
+    "decision_criteria": {
+      "score": 1,
+      "evidence": "A quick POC on their own data, no more than two weeks"
+    },
+    "decision_process": {
+      "score": 1,
+      "evidence": "Priya and staff engineer evaluate; unsure what happens after"
+    },
+    "paper_process": {
+      "score": 0,
+      "evidence": ""
+    },
+    "identify_pain": {
+      "score": 2,
+      "evidence": "Merchants complaining; biggest merchants threaten to move"
+    },
+    "champion": {
+      "score": 2,
+      "evidence": "Priya will share a dataset and supports a POC"
+    },
+    "competition": {
+      "score": 2,
+      "evidence": "Talking to Vertexa; default is to keep tuning"
+    }
+  },
+  "pains": [
+    "Merchant dashboards load in 8-12 seconds at peak",
+    "A third of the data team's time goes on query tuning",
+    "Risk of losing large merchants"
+  ],
+  "objections": [
+    {
+      "category": "timing",
+      "quote": "We can't spend more than two weeks on it."
+    }
+  ],
+  "competitors": [
+    "Vertexa",
+    "status quo (keep tuning)"
+  ],
+  "next_steps": [
+    {
+      "action": "Send POC plan",
+      "owner": "seller",
+      "due": "2026-10-09"
+    },
+    {
+      "action": "Share sample dataset",
+      "owner": "buyer",
+      "due": "2026-10-17"
+    }
+  ],
+  "risks": [
+    "Economic buyer not yet engaged",
+    "Decision process after the technical evaluation is unknown"
+  ],
+  "buyer_sentiment": "positive"
+}

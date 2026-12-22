@@ -1,0 +1,20 @@
+{
+  "meddpicc": {
+    "metrics": 2,
+    "economic_buyer": 2,
+    "decision_criteria": 2,
+    "decision_process": 1,
+    "paper_process": 1,
+    "identify_pain": 3,
+    "champion": 1,
+    "competition": 2
+  },
+  "competitors": [
+    "build in-house"
+  ],
+  "objection_categories": [
+    "competition"
+  ],
+  "has_dated_next_step": true,
+  "buyer_sentiment": "positive"
+}

@@ -1,0 +1,29 @@
+CALL: northwind-2
+DEAL: Northwind Payments
+DATE: 2026-11-03
+ATTENDEES: Sam (AE, Lumen Data Cloud), Priya Rao (Head of Data Engineering), Arjun Mehta (CTO), Northwind Payments
+NOTE: Fictional transcript for demonstration.
+
+Sam: Arjun, thanks for joining. Priya shared the POC results: p95 dashboard latency went from nine seconds to 0.8 seconds on the merchant dataset.
+
+Arjun: I saw that. Impressive. My question is cost. Our warehouse bill is already up forty percent this year.
+
+Sam: On the POC data, cost per query came out about thirty percent lower than your current setup. Would it help if we built the business case on your real numbers?
+
+Arjun: Yes. If this saves the team's tuning time and cuts the bill, I can fund it this quarter. My criteria are simple: under two seconds for merchants, lower cost than today, and it has to pass our security review.
+
+Sam: What does the security review involve?
+
+Priya: Our InfoSec team runs a vendor assessment. Last time it took about five weeks. Then procurement and legal on the MSA.
+
+Arjun: Start the security review now, in parallel. I don't want that to be the reason we miss the Q2 launch.
+
+Sam: Understood. Where does Vertexa stand?
+
+Arjun: They pitched, but they couldn't run a POC on our data in time. It's you or staying as we are.
+
+Sam: Next steps: I'll send the security pack and the business case draft by November 7. Priya, could you introduce us to InfoSec this week?
+
+Priya: I'll set that up by Wednesday.
+
+Arjun: And send me the commercial proposal once the business case is agreed. I'd like to decide before the end of December.

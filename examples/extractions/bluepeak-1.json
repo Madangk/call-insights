@@ -1,0 +1,66 @@
+{
+  "summary": "First call with the Data Platform Lead. Overnight risk batches sometimes finish too late for regulatory reporting. Data residency and next year's budget are open concerns, and no follow-up was booked.",
+  "meddpicc": {
+    "metrics": {
+      "score": 1,
+      "evidence": "Missed the reporting window twice this year"
+    },
+    "economic_buyer": {
+      "score": 1,
+      "evidence": "Probably the CIO"
+    },
+    "decision_criteria": {
+      "score": 0,
+      "evidence": ""
+    },
+    "decision_process": {
+      "score": 1,
+      "evidence": "A platform committee is involved; process unclear"
+    },
+    "paper_process": {
+      "score": 1,
+      "evidence": "Anything cloud goes through a long security review"
+    },
+    "identify_pain": {
+      "score": 2,
+      "evidence": "Compliance escalated missed regulatory windows"
+    },
+    "champion": {
+      "score": 0,
+      "evidence": ""
+    },
+    "competition": {
+      "score": 1,
+      "evidence": "Databricks evaluation in another team"
+    }
+  },
+  "pains": [
+    "Overnight risk batches finish too late for 8am regulatory reports",
+    "Compliance escalations"
+  ],
+  "objections": [
+    {
+      "category": "security",
+      "quote": "Our data has to stay in India, and anything cloud goes through a long security review."
+    },
+    {
+      "category": "timing",
+      "quote": "Budgets for next year aren't set yet."
+    }
+  ],
+  "competitors": [
+    "Databricks"
+  ],
+  "next_steps": [
+    {
+      "action": "Send a data residency case study",
+      "owner": "seller",
+      "due": null
+    }
+  ],
+  "risks": [
+    "No follow-up meeting agreed",
+    "Contact has limited influence"
+  ],
+  "buyer_sentiment": "neutral"
+}

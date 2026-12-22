@@ -1,0 +1,2 @@
+# Only needed for live extraction (python insights.py --live)
+anthropic>=0.40

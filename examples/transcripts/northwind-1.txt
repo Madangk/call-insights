@@ -1,0 +1,33 @@
+CALL: northwind-1
+DEAL: Northwind Payments
+DATE: 2026-10-06
+ATTENDEES: Sam (AE, Lumen Data Cloud), Priya Rao (Head of Data Engineering, Northwind Payments)
+NOTE: Fictional transcript for demonstration.
+
+Sam: Thanks for the time, Priya. We have thirty minutes. I'd like to understand what's going on with your analytics, and at the end we decide together if a next step makes sense. Anything you want to make sure we cover?
+
+Priya: Mainly whether you can handle merchant dashboards. We launched merchant analytics last quarter and it's slow. At peak, dashboards take eight to twelve seconds to load. Merchants are complaining to their account managers.
+
+Sam: What happens when it's slow?
+
+Priya: Support tickets go up and our biggest merchants threaten to move. Product wants it under two seconds before we launch in Southeast Asia in Q2.
+
+Sam: What are you running today?
+
+Priya: Postgres for the app, and a cloud warehouse for analytics. We've been tuning it for months. My team spends maybe a third of its time on query tuning instead of building.
+
+Sam: Have you looked at other options?
+
+Priya: We're talking to one other vendor, Vertexa, and honestly the default is to keep tuning what we have.
+
+Sam: Who else would be involved in a decision like this?
+
+Priya: Me and my staff engineer for the technical side. Anything above budget goes to Arjun, our CTO. I'm not sure what the process looks like after that.
+
+Sam: Would a proof of concept on your own data help?
+
+Priya: Yes, if it's quick. We can't spend more than two weeks on it.
+
+Sam: Then let's do this: I'll send a POC plan by Thursday, and can you share a sample dataset by next Friday, October 17?
+
+Priya: That works. I'll get the dataset to you by the 17th.

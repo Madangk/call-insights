@@ -1,0 +1,66 @@
+{
+  "summary": "Follow-up with the Data Platform Lead. Residency is answered, but a Databricks team is presenting to the platform committee and the budget is frozen until April. The seller has no access to the committee or the CIO.",
+  "meddpicc": {
+    "metrics": {
+      "score": 1,
+      "evidence": "Needs faster regulatory batches; no numbers agreed"
+    },
+    "economic_buyer": {
+      "score": 0,
+      "evidence": "CIO hasn't been involved"
+    },
+    "decision_criteria": {
+      "score": 2,
+      "evidence": "Three-year cost and proof of faster regulatory batches"
+    },
+    "decision_process": {
+      "score": 1,
+      "evidence": "Platform committee meets next month"
+    },
+    "paper_process": {
+      "score": 1,
+      "evidence": "Security review still required"
+    },
+    "identify_pain": {
+      "score": 2,
+      "evidence": "Regulatory reporting deadlines"
+    },
+    "champion": {
+      "score": 0,
+      "evidence": "'I can't get you in front of them'"
+    },
+    "competition": {
+      "score": 2,
+      "evidence": "Databricks has the inside track"
+    }
+  },
+  "pains": [
+    "Regulatory batch reporting deadlines"
+  ],
+  "objections": [
+    {
+      "category": "competition",
+      "quote": "I think Databricks has the inside track."
+    },
+    {
+      "category": "timing",
+      "quote": "Our budget is also frozen until April."
+    }
+  ],
+  "competitors": [
+    "Databricks"
+  ],
+  "next_steps": [
+    {
+      "action": "Send a three-year cost comparison",
+      "owner": "seller",
+      "due": null
+    }
+  ],
+  "risks": [
+    "No access to the platform committee or CIO",
+    "Budget frozen until April",
+    "Competitor favoured internally"
+  ],
+  "buyer_sentiment": "negative"
+}

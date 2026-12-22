@@ -1,0 +1,22 @@
+{
+  "meddpicc": {
+    "metrics": 1,
+    "economic_buyer": 1,
+    "decision_criteria": 2,
+    "decision_process": 1,
+    "paper_process": 1,
+    "identify_pain": 2,
+    "champion": 0,
+    "competition": 2
+  },
+  "competitors": [
+    "Databricks"
+  ],
+  "objection_categories": [
+    "competition",
+    "timing",
+    "internal_priority"
+  ],
+  "has_dated_next_step": false,
+  "buyer_sentiment": "negative"
+}

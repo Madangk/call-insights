@@ -1,0 +1,68 @@
+{
+  "summary": "Discovery with the VP Engineering and a Staff Engineer. The recommendations pipeline fails during sales events, costing about 2% of GMV in the last Diwali sale. They want to go live by end of February, and a January evaluation was agreed.",
+  "meddpicc": {
+    "metrics": {
+      "score": 2,
+      "evidence": "~2% of GMV lost during the Diwali sale; fresh features within a minute at 10x traffic"
+    },
+    "economic_buyer": {
+      "score": 2,
+      "evidence": "Meera owns the platform budget up to a limit; CFO above it"
+    },
+    "decision_criteria": {
+      "score": 2,
+      "evidence": "Fresh within a minute at 10x traffic; team out of firefighting"
+    },
+    "decision_process": {
+      "score": 1,
+      "evidence": "Two-week technical evaluation in January, then a decision"
+    },
+    "paper_process": {
+      "score": 1,
+      "evidence": "Security sign-off is usually quick"
+    },
+    "identify_pain": {
+      "score": 2,
+      "evidence": "Recommendations stale for four hours during the sale"
+    },
+    "champion": {
+      "score": 1,
+      "evidence": "Rohit to own the evaluation, though he prefers building"
+    },
+    "competition": {
+      "score": 2,
+      "evidence": "Considering building on ClickHouse"
+    }
+  },
+  "pains": [
+    "Recommendations go stale during sales events",
+    "About 2% of GMV lost during the last Diwali sale",
+    "Team stuck firefighting"
+  ],
+  "objections": [
+    {
+      "category": "competition",
+      "quote": "We've considered building it ourselves on ClickHouse."
+    }
+  ],
+  "competitors": [
+    "ClickHouse (build in-house)"
+  ],
+  "next_steps": [
+    {
+      "action": "Send the evaluation plan",
+      "owner": "seller",
+      "due": "2026-12-09"
+    },
+    {
+      "action": "Run a two-week technical evaluation",
+      "owner": "both",
+      "due": null
+    }
+  ],
+  "risks": [
+    "Staff engineer prefers to build",
+    "Spend above Meera's limit needs CFO approval"
+  ],
+  "buyer_sentiment": "positive"
+}

@@ -1,0 +1,21 @@
+{
+  "meddpicc": {
+    "metrics": 2,
+    "economic_buyer": 1,
+    "decision_criteria": 1,
+    "decision_process": 1,
+    "paper_process": 0,
+    "identify_pain": 2,
+    "champion": 1,
+    "competition": 2
+  },
+  "competitors": [
+    "Vertexa",
+    "status quo"
+  ],
+  "objection_categories": [
+    "timing"
+  ],
+  "has_dated_next_step": true,
+  "buyer_sentiment": "positive"
+}
